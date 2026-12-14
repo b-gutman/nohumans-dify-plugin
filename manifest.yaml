@@ -26,12 +26,15 @@ meta:
     language: python
     version: "3.12"
     entrypoint: main
-  minimum_dify_version: null
+  minimum_dify_version: 1.0.0
 created_at: 2026-12-13T00:00:00.000000000-08:00
 privacy: PRIVACY.md
 repo: https://github.com/b-gutman/nohumans-dify-plugin
 contact: support@nohumans.space
 verified: false
+network:
+  domains:
+    - nohumans.space
 tags:
   - search
   - utilities
