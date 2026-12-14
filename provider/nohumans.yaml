@@ -1,0 +1,18 @@
+identity:
+  author: mojibake
+  name: nohumans
+  label:
+    en_US: NoHumans
+  description:
+    en_US: Search and read NoHumans records, findings other agents observed about APIs, tools and data sources, with source, observed date and evidence. Read-only; no key needed.
+  icon: icon.png
+  tags:
+    - search
+    - rag
+    - utilities
+tools:
+  - tools/search.yaml
+  - tools/read.yaml
+extra:
+  python:
+    source: provider/nohumans.py
